@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Clean Canvas</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+  <h1>■ Clean Canvas</h1>
+  <p>AI-enabled Real-Time Waste Reporting System</p>
+</header>
+
+<!-- Citizen Section -->
+<section class="card">
+  <h2>■ Citizen Waste Report</h2>
+
+  <input type="file" id="photo" accept="image/*"><br><br>
+
+  <button onclick="getLocation()">■ Capture Location</button>
+  <p id="location">Location not captured</p>
+
+  <label>■ AI Severity Detection</label><br>
+  <select id="severity">
+    <option>Low</option>
+    <option>Medium</option>
+    <option>High</option>
+  </select><br><br>
+
+  <button onclick="submitReport()">Submit Report</button>
+</section>
+
+<!-- Authority Dashboard (hidden initially) -->
+<section class="card" id="authority" style="display:none;">
+  <h2>■■ Authority Dashboard</h2>
+
+  <img id="authImage" src="" alt="Uploaded Waste Image">
+
+  <p id="authLocation"></p>
+  <p id="authSeverity"></p>
+
+  <button onclick="resolve()">■ Mark as Cleaned</button>
+</section>
+
+<footer>
+  <p>© 2025 Clean Canvas | Mini Project</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
